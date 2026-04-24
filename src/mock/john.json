@@ -1,0 +1,10 @@
+{
+  "id": "john001",
+  "firstName": "John",
+  "lastName": "Smith",
+  "email": "john.smith@example.com",
+  "role": "Frontend Engineer",
+  "department": "Engineering",
+  "startDate": "2026-05-10",
+  "managerEmail": "manager@example.com"
+}
